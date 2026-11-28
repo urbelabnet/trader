@@ -1,15 +1,15 @@
 {
-  "runId": "2026-11-27-2140",
-  "sveglia": "chiusura",
-  "quando": "2026-11-27 21:40",
-  "epoch": 1795812000000,
+  "runId": "2026-11-28-0900",
+  "sveglia": "briefing",
+  "quando": "2026-11-28 09:00",
+  "epoch": 1795852800000,
   "ordini": [],
   "rifiutati": [],
   "conto": 95003.86,
-  "piano": "Il mercato è attualmente chiuso e la sessione è terminata, quindi non posso inserire alcun nuovo ordine. La posizione aperta su SPY chiude la giornata in leggero guadagno e rispetta pienamente tutti i parametri di rischio del portafoglio. C'è stata una sveglia saltata durante il pomeriggio ma non richiede azioni correttive al momento della chiusura. Mantengo quindi la posizione attuale in attesa della prossima apertura ufficiale della borsa.",
-  "perLaProssima": "Controllare l'apertura della prossima sessione di mercato per valutare la tenuta del prezzo di SPY e verificare eventuali nuove opportunità di diversificazione.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2026-11-27 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
-  "equityGiorno": 94974.74,
+  "piano": "Mi trovo nella fase di briefing con il mercato attualmente chiuso, motivo per cui non è possibile inserire alcun ordine. La posizione attiva su SPY mostra un piccolo guadagno non realizzato e si mantiene ampiamente al di sotto del limite massimo di concentrazione del 20% del conto. La sveglia pomeridiana è stata saltata a causa di un'interruzione di corrente, ma gli eventi passati non richiedono azioni correttive retroattive. Perciò, scelgo di mantenere l'attuale assetto senza variazioni in attesa della riapertura ufficiale dei listini.",
+  "perLaProssima": "Verificare l'apertura del mercato alla prossima sveglia utile per monitorare la stabilità di SPY e valutare possibili ingressi su altri titoli dell'universo consentito.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-11-28 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 95003.86,
   "posizioni": [
     {
       "simbolo": "SPY",
