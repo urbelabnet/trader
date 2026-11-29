@@ -1,14 +1,14 @@
 {
-  "runId": "2026-11-28-0900",
+  "runId": "2026-11-29-0900",
   "sveglia": "briefing",
-  "quando": "2026-11-28 09:00",
-  "epoch": 1795852800000,
+  "quando": "2026-11-29 09:00",
+  "epoch": 1795939200000,
   "ordini": [],
   "rifiutati": [],
   "conto": 95003.86,
-  "piano": "Mi trovo nella fase di briefing con il mercato attualmente chiuso, motivo per cui non è possibile inserire alcun ordine. La posizione attiva su SPY mostra un piccolo guadagno non realizzato e si mantiene ampiamente al di sotto del limite massimo di concentrazione del 20% del conto. La sveglia pomeridiana è stata saltata a causa di un'interruzione di corrente, ma gli eventi passati non richiedono azioni correttive retroattive. Perciò, scelgo di mantenere l'attuale assetto senza variazioni in attesa della riapertura ufficiale dei listini.",
-  "perLaProssima": "Verificare l'apertura del mercato alla prossima sveglia utile per monitorare la stabilità di SPY e valutare possibili ingressi su altri titoli dell'universo consentito.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-11-28 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "piano": "Il mercato è attualmente chiuso poiché ci troviamo in un momento di briefing. Osservo la presenza di una sola posizione aperta su SPY che registra un modesto guadagno e rispetta il limite massimo del venti percento del capitale totale. Non posso eseguire alcuna operazione in questa fase di inattività dei listini. Pertanto, decido di mantenere la situazione attuale senza apportare modifiche al portafoglio.",
+  "perLaProssima": "Controllare la riapertura dei mercati alla prossima sveglia per verificare la tenuta della posizione su SPY e valutare eventuali nuove opportunità di acquisto tra i titoli consentiti.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-11-29 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
   "equityGiorno": 95003.86,
   "posizioni": [
     {
