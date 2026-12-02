@@ -1,33 +1,33 @@
 {
-  "runId": "2026-12-01-0900",
+  "runId": "2026-12-02-0900",
   "sveglia": "briefing",
-  "quando": "2026-12-01 09:00",
-  "epoch": 1796112000000,
+  "quando": "2026-12-02 09:00",
+  "epoch": 1796198400000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 95174.16,
-  "piano": "Siamo in fase di briefing con il mercato chiuso, quindi non posso inserire alcun ordine operativo. Attualmente detengo una sola posizione su SPY che registra una performance positiva e si mantiene entro i limiti di rischio. Il saldo di cassa è consistente, ma attendo l'apertura effettiva delle contrattazioni per valutare la direzione del mercato. Mantengo la strategia di osservazione senza forzare nuovi ingressi in questo momento.",
-  "perLaProssima": "Verificare l'apertura dei mercati, controllare l'andamento della posizione aperta su SPY e monitorare QQQ per un potenziale nuovo ingresso se le condizioni tecniche saranno favorevoli.",
+  "conto": 95275.82,
+  "piano": "Mi trovo nella fase di briefing mattutino con il mercato chiuso, pertanto non è consentito inserire ordini operativi. La posizione attuale su SPY mostra un buon profitto e non richiede interventi urgenti. Dispongo di liquidità adeguata per valutare eventuali nuove opportunità di acquisto una volta avviate le contrattazioni. Tengo d'occhio QQQ e altri titoli dell'universo per individuare segnali di forza in vista delle prossime aperture.",
+  "perLaProssima": "Monitorare l'apertura ufficiale del mercato alle 15:30 ora italiana, osservare il comportamento della posizione su SPY e valutare possibili ingressi su QQQ o altri strumenti se la volatilità lo permetterà.",
   "note": "",
-  "equityGiorno": 95174.16,
+  "equityGiorno": 95275.82,
   "posizioni": [
     {
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 734.87,
-      "pnlPerc": 0.016727081546252017
+      "prezzo": 738.78,
+      "pnlPerc": 0.02213674977171477
     }
   ],
   "quotazioni": {
-    "SPY": 732.95,
-    "QQQ": 657.96,
-    "IWM": 273.55,
-    "AAPL": 352.57,
-    "MSFT": 486.14,
-    "NVDA": 151.55,
-    "GLD": 332.16,
-    "TLT": 81.22
+    "SPY": 738.82,
+    "QQQ": 669.08,
+    "IWM": 275.68,
+    "AAPL": 351.49,
+    "MSFT": 475.285,
+    "NVDA": 156.75,
+    "GLD": 330.69,
+    "TLT": 79.91
   },
   "ordini48h": [
     {
