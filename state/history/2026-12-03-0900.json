@@ -1,0 +1,114 @@
+{
+  "runId": "2026-12-03-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-03 09:00",
+  "epoch": 1796284800000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 95221.74,
+  "piano": "Mi trovo nella fase di briefing mattutino con il mercato ancora chiuso, pertanto non posso inserire alcun ordine operativo. Analizzando la situazione attuale, noto che l'unica posizione aperta è su SPY, la quale mostra una performance positiva costante. La liquidità disponibile è elevata e la gestione del rischio rispetta i limiti stabiliti. In questa fase preliminare preferisco mantenere lo status quo e attendere l'apertura delle contrattazioni.",
+  "perLaProssima": "Controllare l'apertura del mercato e la tenuta dei prezzi di SPY, valutando se inserire nuovi titoli se si presentano buone occasioni.",
+  "note": "",
+  "equityGiorno": 95221.74,
+  "posizioni": [
+    {
+      "simbolo": "SPY",
+      "qty": 26,
+      "prezzoCarico": 722.78,
+      "prezzo": 736.7,
+      "pnlPerc": 0.01925897230139195
+    }
+  ],
+  "quotazioni": {
+    "SPY": 738.11,
+    "QQQ": 664.68,
+    "IWM": 276.64,
+    "AAPL": 351,
+    "MSFT": 476.655,
+    "NVDA": 151.62,
+    "GLD": 335.4,
+    "TLT": 79.79
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-25T17:55:10.395932Z",
+      "prezzoMed": 624.876897
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.707236Z",
+      "prezzoMed": 650.681724
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.549456Z",
+      "prezzoMed": 722.78
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-20T16:02:15.172261Z",
+      "prezzoMed": 705.348462
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-11-16T16:00:10.743393Z",
+      "prezzoMed": 667.6975
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-11-12T17:38:18.040035Z",
+      "prezzoMed": 691.185
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "sell",
+      "qty": 52,
+      "stato": "filled",
+      "creatoIl": "2026-11-12T15:36:28.919672Z",
+      "prezzoMed": 354.07
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-09T15:36:11.147742Z",
+      "prezzoMed": 749.35
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 25,
+      "stato": "filled",
+      "creatoIl": "2026-11-05T17:40:40.253838Z",
+      "prezzoMed": 737.5
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 52,
+      "stato": "filled",
+      "creatoIl": "2026-11-05T15:35:44.919105Z",
+      "prezzoMed": 376.200577
+    }
+  ]
+}
