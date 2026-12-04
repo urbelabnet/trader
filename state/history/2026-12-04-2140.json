@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-04-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-04 21:40",
+  "epoch": 1796416800000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 94993.3,
+  "piano": "Il mercato e attualmente chiuso per la sessione serale e non posso inserire nuovi ordini operativi. In portafoglio detengo posizioni su QQQ e SPY, entrambe in condizioni tecniche stabili nonostante la chiusura. La liquidita residua e elevata e consente una buona flessibilita futura. Il controllo del rischio e rispettato senza violare i limiti percentuali per singolo titolo.",
+  "perLaProssima": "Verificare l'apertura della prossima sessione di contrattazione monitorando i livelli di prezzo di SPY e QQQ e valutare eventuali variazioni di volatilita.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2026-12-04 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 95143.74,
+  "posizioni": [
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 655.22,
+      "prezzo": 655.01,
+      "pnlPerc": -0.0003205030371478837
+    },
+    {
+      "simbolo": "SPY",
+      "qty": 26,
+      "prezzoCarico": 722.78,
+      "prezzo": 728.14,
+      "pnlPerc": 0.007415811173524466
+    }
+  ],
+  "quotazioni": {
+    "SPY": 728.21,
+    "QQQ": 653.89,
+    "IWM": 275.75,
+    "AAPL": 345.71,
+    "MSFT": 450.2,
+    "NVDA": 138.35,
+    "GLD": 346.925,
+    "TLT": 80.5
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-04T15:49:43.309761Z",
+      "prezzoMed": 655.22
+    }
+  ]
+}
