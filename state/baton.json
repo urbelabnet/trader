@@ -1,33 +1,33 @@
 {
-  "runId": "2026-12-03-1830",
-  "sveglia": "meta",
-  "quando": "2026-12-03 18:30",
-  "epoch": 1796319000000,
+  "runId": "2026-12-04-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-04 09:00",
+  "epoch": 1796371200000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 95268.28,
-  "piano": "Osservo che il portafoglio ha una singola posizione aperta su SPY che sta registrando una performance positiva vicina al due per cento. La liquidità disponibile è ampia, ma ritengo opportuno mantenere prudenza e non aprire nuove posizioni in questo momento. L'esposizione attuale rispetta i limiti di rischio e preferisco attendere una maggiore chiarezza sul mercato prima di impiegare ulteriore capitale. Non ci sono segnali operativi urgenti che giustificino l'invio di nuovi ordini.",
-  "perLaProssima": "Verificare la tenuta del profitto sulla posizione SPY e controllare eventuali variazioni di tendenza sui principali indici per valutare ingressi futuri.",
+  "conto": 95143.74,
+  "piano": "Siamo in fase di briefing mattutino con il mercato chiuso, quindi non posso inserire ordini operativi. Attualmente detengo una sola posizione aperta su SPY che sta mostrando una buona tenuta con un guadagno percentuale interessante. La liquidità è ampiamente sopra il cinquanta percento del capitale totale, garantendo un'ottima flessibilità futura. Valuto la situazione complessivamente stabile e priva di urgenze, preferendo attendere l'apertura delle borse per analizzare i flussi.",
+  "perLaProssima": "Controllare la reazione dei prezzi all'apertura ufficiale del mercato e monitorare il comportamento di SPY e QQQ per individuare eventuali opportunità di nuovo ingresso o segnali di alleggerimento.",
   "note": "",
-  "equityGiorno": 95221.74,
+  "equityGiorno": 95143.74,
   "posizioni": [
     {
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 738.49,
-      "pnlPerc": 0.02173552118210249
+      "prezzo": 733.7,
+      "pnlPerc": 0.01510833171919543
     }
   ],
   "quotazioni": {
-    "SPY": 738.46,
-    "QQQ": 671.795,
-    "IWM": 276.44,
-    "AAPL": 345.865,
-    "MSFT": 467.74,
-    "NVDA": 149.57,
-    "GLD": 343.155,
-    "TLT": 79.795
+    "SPY": 739.22,
+    "QQQ": 671.97,
+    "IWM": 276.73,
+    "AAPL": 346.83,
+    "MSFT": 467.135,
+    "NVDA": 150.5,
+    "GLD": 342.39,
+    "TLT": 79.83
   },
   "ordini48h": [
     {
