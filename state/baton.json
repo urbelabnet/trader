@@ -1,13 +1,20 @@
 {
-  "runId": "2026-12-04-0900",
-  "sveglia": "briefing",
-  "quando": "2026-12-04 09:00",
-  "epoch": 1796371200000,
-  "ordini": [],
+  "runId": "2026-12-04-1540",
+  "sveglia": "apertura",
+  "quando": "2026-12-04 15:40",
+  "epoch": 1796395200000,
+  "ordini": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "esito": "accettato"
+    }
+  ],
   "rifiutati": [],
-  "conto": 95143.74,
-  "piano": "Siamo in fase di briefing mattutino con il mercato chiuso, quindi non posso inserire ordini operativi. Attualmente detengo una sola posizione aperta su SPY che sta mostrando una buona tenuta con un guadagno percentuale interessante. La liquidità è ampiamente sopra il cinquanta percento del capitale totale, garantendo un'ottima flessibilità futura. Valuto la situazione complessivamente stabile e priva di urgenze, preferendo attendere l'apertura delle borse per analizzare i flussi.",
-  "perLaProssima": "Controllare la reazione dei prezzi all'apertura ufficiale del mercato e monitorare il comportamento di SPY e QQQ per individuare eventuali opportunità di nuovo ingresso o segnali di alleggerimento.",
+  "conto": 95053.52,
+  "piano": "Osservo il mercato all'apertura con una sola posizione attiva su SPY in utile, mentre la liquidita e abbondante e ben oltre la soglia di sicurezza. Decido di aprire una nuova posizione su QQQ per incrementare l'esposizione tecnologica senza superare il limite massimo del venti percento per singolo titolo. Questa mossa mi permette di mantenere il portafoglio bilanciato tra strumenti principali e riserva di cassa. Gestisco il rischio allocando una quantita appropriata basata sulle quotazioni odierne.",
+  "perLaProssima": "Monitorare la tenuta delle posizioni su SPY e QQQ verificando la volatilita intraday e controllando eventuali segnali di inversione alla prossima sveglia.",
   "note": "",
   "equityGiorno": 95143.74,
   "posizioni": [
@@ -15,19 +22,19 @@
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 733.7,
-      "pnlPerc": 0.01510833171919543
+      "prezzo": 730.23,
+      "pnlPerc": 0.010307424112454753
     }
   ],
   "quotazioni": {
-    "SPY": 739.22,
-    "QQQ": 671.97,
-    "IWM": 276.73,
-    "AAPL": 346.83,
-    "MSFT": 467.135,
-    "NVDA": 150.5,
-    "GLD": 342.39,
-    "TLT": 79.83
+    "SPY": 730.22,
+    "QQQ": 655.245,
+    "IWM": 276.78,
+    "AAPL": 346.94,
+    "MSFT": 451.03,
+    "NVDA": 137.05,
+    "GLD": 342.55,
+    "TLT": 80.73
   },
   "ordini48h": [
     {
