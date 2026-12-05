@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-05-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-05 09:00",
+  "epoch": 1796457600000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 94974.93,
+  "piano": "Il mercato risulta attualmente chiuso durante questo briefing mattutito, impedendo quindi l'inserimento di qualsiasi ordine operativo. Analizzando il portafoglio attuale, noto che le posizioni aperte su SPY e QQQ mantengono una struttura stabile e rispettano i limiti massimi consentiti. La liquidita disponibile e superiore al cinquanta percento dell'equity totale, offrendo ampie possibilita di manovra futura. Non eseguo alcuna operazione in attesa dell'apertura delle contrattazioni e del prossimo monitoraggio.",
+  "perLaProssima": "Controllare l'effettiva apertura del mercato alla prossima sveglia e verificare l'andamento dei prezzi di SPY e QQQ.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-05 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 94974.93,
+  "posizioni": [
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 655.22,
+      "prezzo": 654.41,
+      "pnlPerc": -0.0012362260004274276
+    },
+    {
+      "simbolo": "SPY",
+      "qty": 26,
+      "prezzoCarico": 722.78,
+      "prezzo": 728.08,
+      "pnlPerc": 0.007332798361880611
+    }
+  ],
+  "quotazioni": {
+    "SPY": 728.21,
+    "QQQ": 654.91,
+    "IWM": 275.75,
+    "AAPL": 345.71,
+    "MSFT": 450.2,
+    "NVDA": 136.52,
+    "GLD": 346.925,
+    "TLT": 80.5
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-04T15:49:43.309761Z",
+      "prezzoMed": 655.22
+    }
+  ]
+}
