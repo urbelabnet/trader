@@ -1,40 +1,40 @@
 {
-  "runId": "2026-12-08-1830",
-  "sveglia": "meta",
-  "quando": "2026-12-08 18:30",
-  "epoch": 1796751000000,
+  "runId": "2026-12-09-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-09 21:40",
+  "epoch": 1796848800000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 94743.73,
-  "piano": "Osservo il portafoglio composto dalle posizioni attive su SPY e QQQ, che mostrano rispettivamente un piccolo profitto e una lieve perdita contenuta. La liquidità disponibile è ampia, superando il cinquantotto percento del capitale totale. Non ci sono segnali di forte inversione o criticità tali da giustificare l'apertura di nuove operazioni o la chiusura di quelle esistenti. Scelgo quindi di mantenere lo stato attuale senza inviare ordini.",
-  "perLaProssima": "Monitorare la tenuta dei supporti per SPY e QQQ e verificare se la liquidità disponibile possa essere impiegata per diversificare su altri asset consentiti.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-08 09:00\n· apertura di 2026-12-08 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
-  "equityGiorno": 94743.73,
+  "conto": 94952.65,
+  "piano": "Il mercato è attualmente chiuso e la sessione è terminata, pertanto non è possibile inviare nuovi ordini. Le posizioni aperte su SPY e QQQ si mantengono stabili con variazioni percentuali limitate e non richiedono interventi urgenti. Dispongo di una buona liquidità ma rispetto la regola di non operare a mercato chiuso. Verificherò la tenuta dei livelli alla prossima apertura.",
+  "perLaProssima": "Controllare l'apertura dei mercati nella prossima sessione monitorando l'andamento di SPY e QQQ e valutando eventuali nuove opportunità di diversificazione con la liquidità disponibile.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-09 09:00\n· apertura di 2026-12-09 15:40\n· meta di 2026-12-09 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 94952.65,
   "posizioni": [
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 655.22,
-      "prezzo": 649.5098,
-      "pnlPerc": -0.008714935441531067
+      "prezzo": 655.75,
+      "pnlPerc": 0.0008088886175635247
     },
     {
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 724.465,
-      "pnlPerc": 0.0023312764603337934
+      "prezzo": 725.78,
+      "pnlPerc": 0.004150640582196519
     }
   ],
   "quotazioni": {
-    "SPY": 724.465,
-    "QQQ": 649.55,
-    "IWM": 270.42,
-    "AAPL": 352.4,
-    "MSFT": 475.795,
-    "NVDA": 131.51,
-    "GLD": 345.1,
-    "TLT": 80.63
+    "SPY": 726.38,
+    "QQQ": 653.61,
+    "IWM": 272.47,
+    "AAPL": 352.46,
+    "MSFT": 457.41,
+    "NVDA": 134.25,
+    "GLD": 350.27,
+    "TLT": 81.02
   },
   "ordini48h": [
     {
