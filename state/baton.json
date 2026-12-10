@@ -1,29 +1,29 @@
 {
-  "runId": "2026-12-09-2140",
-  "sveglia": "chiusura",
-  "quando": "2026-12-09 21:40",
-  "epoch": 1796848800000,
+  "runId": "2026-12-10-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-10 09:00",
+  "epoch": 1796889600000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 94952.65,
-  "piano": "Il mercato è attualmente chiuso e la sessione è terminata, pertanto non è possibile inviare nuovi ordini. Le posizioni aperte su SPY e QQQ si mantengono stabili con variazioni percentuali limitate e non richiedono interventi urgenti. Dispongo di una buona liquidità ma rispetto la regola di non operare a mercato chiuso. Verificherò la tenuta dei livelli alla prossima apertura.",
-  "perLaProssima": "Controllare l'apertura dei mercati nella prossima sessione monitorando l'andamento di SPY e QQQ e valutando eventuali nuove opportunità di diversificazione con la liquidità disponibile.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-09 09:00\n· apertura di 2026-12-09 15:40\n· meta di 2026-12-09 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
-  "equityGiorno": 94952.65,
+  "conto": 94480.69,
+  "piano": "Ci troviamo in un momento di briefing con il mercato ancora chiuso, quindi non è possibile inserire alcun ordine operativo. Osservo le posizioni attuali su QQQ e SPY che mostrano lievi perdite non realizzate ma senza segnali critici di allarme. La liquidità disponibile è ampia, ma attendo l'apertura ufficiale delle borse per valutare l'andamento dei prezzi. Rispetto rigorosamente la regola di non inviare ordini durante le fasi di briefing a mercati chiusi.",
+  "perLaProssima": "Controllare l'apertura della sessione di mercato monitorando i prezzi correnti di SPY e QQQ per verificare la reazione dei prezzi e valutare possibili nuovi ingressi o gestioni del rischio.",
+  "note": "",
+  "equityGiorno": 94480.69,
   "posizioni": [
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 655.22,
-      "prezzo": 655.75,
-      "pnlPerc": 0.0008088886175635247
+      "prezzo": 645.45,
+      "pnlPerc": -0.014911022252067979
     },
     {
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 725.78,
-      "pnlPerc": 0.004150640582196519
+      "prezzo": 718.72,
+      "pnlPerc": -0.005617200254572547
     }
   ],
   "quotazioni": {
