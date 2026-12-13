@@ -1,14 +1,14 @@
 {
-  "runId": "2026-12-12-0900",
+  "runId": "2026-12-13-0900",
   "sveglia": "briefing",
-  "quando": "2026-12-12 09:00",
-  "epoch": 1797062400000,
+  "quando": "2026-12-13 09:00",
+  "epoch": 1797148800000,
   "ordini": [],
   "rifiutati": [],
   "conto": 93994.87,
-  "piano": "Mi trovo nella fase di briefing mattutino con il mercato ancora chiuso, quindi non posso inserire ordini operativi. Osservo le posizioni aperte su SPY e QQQ, entrambe in leggera perdita ma senza segnali critici urgenti. La liquidità disponibile è ampia e copre ampiamente i margini di rischio attuali. Monitoro la situazione patrimoniale complessiva in attesa dell'apertura ufficiale delle borse.",
-  "perLaProssima": "Verificare l'apertura dei mercati, controllare la tenuta dei livelli chiave su SPY e QQQ e valutare se intervenire con nuove operazioni o chiusure difensive.",
-  "note": "",
+  "piano": "Ci troviamo in un momento di briefing con il mercato chiuso, pertanto non è possibile inserire ordini operativi. Il portafoglio detiene posizioni aperte su QQQ e SPY, entrambe in flessione negativa ma comunque entro soglie gestibili. La liquidità è ampiamente sufficiente a coprire il rischio e non richiede interventi urgenti. Analizzo lo stato patrimoniale complessivo in vista delle future aperture.",
+  "perLaProssima": "Verificare l'andamento dei prezzi all'apertura della prossima sessione e valutare eventuali segnali tecnici su SPY e QQQ.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-13 15:40\n· meta di 2026-12-13 18:30\n· chiusura di 2026-12-13 21:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
   "equityGiorno": 93994.87,
   "posizioni": [
     {
