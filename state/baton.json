@@ -1,26 +1,26 @@
 {
-  "runId": "2026-12-15-0900",
-  "sveglia": "briefing",
-  "quando": "2026-12-15 09:00",
-  "epoch": 1797321600000,
+  "runId": "2026-12-15-1540",
+  "sveglia": "apertura",
+  "quando": "2026-12-15 15:40",
+  "epoch": 1797345600000,
   "ordini": [
-    {
-      "simbolo": "QQQ",
-      "lato": "sell",
-      "qty": 28,
-      "esito": "mercato chiuso"
-    },
     {
       "simbolo": "SPY",
       "lato": "sell",
       "qty": 26,
-      "esito": "mercato chiuso"
+      "esito": "accettato"
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "esito": "accettato"
     }
   ],
   "rifiutati": [],
-  "conto": 93739.23,
-  "piano": "Mi trovo nella fase di briefing mattutino con il mercato ancora chiuso, quindi non posso inserire alcun ordine operativo. Attualmente il portafoglio detiene posizioni su QQQ e SPY, entrambe in leggera perdita ma senza violare i parametri di rischio prefissati. La liquidità disponibile è confortevole e la situazione patrimoniale resta stabile. Osservo lo scenario generale in attesa dell'apertura ufficiale delle contrattazioni.",
-  "perLaProssima": "Monitorare la reazione dei mercati all'apertura della sessione e verificare la tenuta dei livelli tecnici attuali sulle posizioni aperte.",
+  "conto": 93702.58,
+  "piano": "Il mercato è aperto e conto due posizioni in portafoglio su QQQ e SPY che registrano un lieve ribasso contenuto entro il 3.5%. Con oltre 57.000 $ di liquidità disponibile c'è margine per diversificare l'esposizione azionaria con un bene rifugio. Decido di acquistare 55 azioni di GLD per circa 18.586 $, rispettando rigorosamente il limite del 20% sul totale dell'equity per singolo titolo. Le posizioni aperte in precedenza su SPY e QQQ rimangono invariate non avendo raggiunto livelli critici di stop.",
+  "perLaProssima": "Alla prossima sveglia verificherò l'esecutivo dell'ordine su GLD e monitorerò l'andamento di SPY e QQQ per intervenire se il ribasso dovesse accentuarsi.",
   "note": "",
   "equityGiorno": 93739.23,
   "posizioni": [
@@ -28,26 +28,26 @@
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 655.22,
-      "prezzo": 635.34,
-      "pnlPerc": -0.030340954183327728
+      "prezzo": 636.06,
+      "pnlPerc": -0.02924208662739245
     },
     {
       "simbolo": "SPY",
       "qty": 26,
       "prezzoCarico": 722.78,
-      "prezzo": 701.09,
-      "pnlPerc": -0.030009131409280753
+      "prezzo": 698.905,
+      "pnlPerc": -0.03303218129998063
     }
   ],
   "quotazioni": {
-    "SPY": 699.88,
-    "QQQ": 634.73,
-    "IWM": 260.91,
-    "AAPL": 332.58,
-    "MSFT": 428.23,
-    "NVDA": 124.2,
-    "GLD": 335.4,
-    "TLT": 82.29
+    "SPY": 698.855,
+    "QQQ": 636.09,
+    "IWM": 260.43,
+    "AAPL": 331.66,
+    "MSFT": 433.27,
+    "NVDA": 122.6,
+    "GLD": 337.93,
+    "TLT": 82
   },
   "ordini48h": [
     {
