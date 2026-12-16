@@ -1,0 +1,58 @@
+{
+  "runId": "2026-12-16-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-16 21:40",
+  "epoch": 1797453600000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93472.31,
+  "piano": "Il mercato è attualmente chiuso e la sessione di contrattazione è terminata. In osservanza delle regole, non è possibile inserire ordini a mercato chiuso. Attualmente detengo una sola posizione aperta in GLD, che mostra una leggera flessione ma nessun segnale tecnico critico. La liquidità residua è ampia e permette di pianificare con calma le mosse per la prossima seduta.",
+  "perLaProssima": "Verificare l'apertura dei mercati nella prossima sessione, controllando in particolare il comportamento di GLD e l'andamento generale degli indici principali per valutare eventuali nuove opportunità di ingresso.",
+  "note": "",
+  "equityGiorno": 93489.54,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 334.9714,
+      "pnlPerc": -0.00956239750775148
+    }
+  ],
+  "quotazioni": {
+    "SPY": 696.18,
+    "QQQ": 640,
+    "IWM": 258.72,
+    "AAPL": 326.52,
+    "MSFT": 421.64,
+    "NVDA": 123.27,
+    "GLD": 335.1,
+    "TLT": 81.58
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    }
+  ]
+}

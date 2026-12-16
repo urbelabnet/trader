@@ -1,49 +1,43 @@
 {
-  "runId": "2026-12-16-1830",
-  "sveglia": "meta",
-  "quando": "2026-12-16 18:30",
-  "epoch": 1797442200000,
-  "ordini": [
-    {
-      "simbolo": "QQQ",
-      "lato": "sell",
-      "qty": 28,
-      "esito": "accettato"
-    }
-  ],
+  "runId": "2026-12-16-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-16 21:40",
+  "epoch": 1797453600000,
+  "ordini": [],
   "rifiutati": [],
-  "conto": 93308.33,
-  "piano": "Osservo che il portafoglio detiene le posizioni aperte in GLD e QQQ, entrambe in leggera perdita ma lontane da livelli di stop critici o di urgenza. La liquidità disponibile è buona e mi permette di mantenere le posizioni attuali senza forzare ingressi o uscite in questo momento. Decido di non inserire nuovi ordini oggi per evitare decisioni emotive dopo la sveglia saltata.",
-  "perLaProssima": "Controllo l'evoluzione dei prezzi di QQQ e GLD alla prossima sveglia e monitoro la tenuta dei supporti per decidere eventuali incrementi o riduzioni.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-16 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "conto": 93472.31,
+  "piano": "Il mercato è attualmente chiuso e la sessione di contrattazione è terminata. In osservanza delle regole, non è possibile inserire ordini a mercato chiuso. Attualmente detengo una sola posizione aperta in GLD, che mostra una leggera flessione ma nessun segnale tecnico critico. La liquidità residua è ampia e permette di pianificare con calma le mosse per la prossima seduta.",
+  "perLaProssima": "Verificare l'apertura dei mercati nella prossima sessione, controllando in particolare il comportamento di GLD e l'andamento generale degli indici principali per valutare eventuali nuove opportunità di ingresso.",
+  "note": "",
   "equityGiorno": 93489.54,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 331.93,
-      "pnlPerc": -0.018555156066302852
-    },
-    {
-      "simbolo": "QQQ",
-      "qty": 28,
-      "prezzoCarico": 655.22,
-      "prezzo": 634.3,
-      "pnlPerc": -0.031928207319679
+      "prezzo": 334.9714,
+      "pnlPerc": -0.00956239750775148
     }
   ],
   "quotazioni": {
-    "SPY": 693.8,
-    "QQQ": 634.315,
-    "IWM": 257.65,
-    "AAPL": 327.09,
-    "MSFT": 425.71,
-    "NVDA": 120.07,
-    "GLD": 331.93,
-    "TLT": 81.365
+    "SPY": 696.18,
+    "QQQ": 640,
+    "IWM": 258.72,
+    "AAPL": 326.52,
+    "MSFT": 421.64,
+    "NVDA": 123.27,
+    "GLD": 335.1,
+    "TLT": 81.58
   },
   "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    },
     {
       "simbolo": "GLD",
       "lato": "buy",
