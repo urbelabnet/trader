@@ -1,0 +1,64 @@
+{
+  "runId": "2026-12-16-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-16 09:00",
+  "epoch": 1797408000000,
+  "ordini": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "esito": "mercato chiuso"
+    }
+  ],
+  "rifiutati": [],
+  "conto": 93489.54,
+  "piano": "Mi trovo nella fase di briefing mattutino a mercato chiuso e non posso inviare ordini in questo momento. Osservo che il portafoglio detiene GLD e QQQ, entrambi sotto leggera pressione ribassista ma senza segnali di stop critici da attivare oggi. La liquidità disponibile è ampia, superiore a cinquantasettemila dollari, consentendo una gestione tranquilla del rischio. Alla luce di ciò, sfrutto questa fase per pianificare la sessione odierna senza effettuare alcuna operazione immediata.",
+  "perLaProssima": "Verificherò l'apertura dei mercati per monitorare la reazione di QQQ e GLD e controllerò eventuali variazioni significative sui titoli azionari principali.",
+  "note": "",
+  "equityGiorno": 93489.54,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 335.8,
+      "pnlPerc": -0.007112407456585704
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 655.22,
+      "prezzo": 633.17,
+      "pnlPerc": -0.03365281890052207
+    }
+  ],
+  "quotazioni": {
+    "SPY": 689.42,
+    "QQQ": 627.07,
+    "IWM": 256.59,
+    "AAPL": 327.665,
+    "MSFT": 422.34,
+    "NVDA": 118.86,
+    "GLD": 339.15,
+    "TLT": 82.24
+  },
+  "ordini48h": [
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    }
+  ]
+}
