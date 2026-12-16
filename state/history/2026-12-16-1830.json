@@ -1,0 +1,64 @@
+{
+  "runId": "2026-12-16-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-16 18:30",
+  "epoch": 1797442200000,
+  "ordini": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "esito": "accettato"
+    }
+  ],
+  "rifiutati": [],
+  "conto": 93308.33,
+  "piano": "Osservo che il portafoglio detiene le posizioni aperte in GLD e QQQ, entrambe in leggera perdita ma lontane da livelli di stop critici o di urgenza. La liquidità disponibile è buona e mi permette di mantenere le posizioni attuali senza forzare ingressi o uscite in questo momento. Decido di non inserire nuovi ordini oggi per evitare decisioni emotive dopo la sveglia saltata.",
+  "perLaProssima": "Controllo l'evoluzione dei prezzi di QQQ e GLD alla prossima sveglia e monitoro la tenuta dei supporti per decidere eventuali incrementi o riduzioni.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-16 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93489.54,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 331.93,
+      "pnlPerc": -0.018555156066302852
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 655.22,
+      "prezzo": 634.3,
+      "pnlPerc": -0.031928207319679
+    }
+  ],
+  "quotazioni": {
+    "SPY": 693.8,
+    "QQQ": 634.315,
+    "IWM": 257.65,
+    "AAPL": 327.09,
+    "MSFT": 425.71,
+    "NVDA": 120.07,
+    "GLD": 331.93,
+    "TLT": 81.365
+  },
+  "ordini48h": [
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    }
+  ]
+}
