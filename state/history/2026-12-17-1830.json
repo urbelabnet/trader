@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-17-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-17 18:30",
+  "epoch": 1797528600000,
+  "ordini": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "esito": "accettato"
+    }
+  ],
+  "rifiutati": [],
+  "conto": 93710,
+  "piano": "Osservo il mercato aperto con GLD gia in portafoglio in leggero utile e una buona liquidità disponibile sul conto. Considerato che la precedente posizione su QQQ era stata chiusa nei giorni scorsi, decido di riaprirla per mantenere diversificato il portafoglio. Dispongo di fondi sufficienti per acquistare 28 azioni di QQQ restando ampiamente sotto il limite del venti percento per singolo titolo. Questa mossa mi permette di sfruttare il capitale in eccesso senza violare le regole del risk management.",
+  "perLaProssima": "Controllare l'andamento delle posizioni aperte su GLD e QQQ alla prossima sveglia, verificando eventuali variazioni significative dei prezzi e l'esposizione totale.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-17 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93503.2,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 339.3,
+      "pnlPerc": 0.0032363315961300484
+    }
+  ],
+  "quotazioni": {
+    "SPY": 717.14,
+    "QQQ": 665.115,
+    "IWM": 264.49,
+    "AAPL": 328.885,
+    "MSFT": 440.865,
+    "NVDA": 137.515,
+    "GLD": 339.51,
+    "TLT": 80.7
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    }
+  ]
+}
