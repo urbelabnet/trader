@@ -1,33 +1,33 @@
 {
-  "runId": "2026-12-16-2140",
-  "sveglia": "chiusura",
-  "quando": "2026-12-16 21:40",
-  "epoch": 1797453600000,
+  "runId": "2026-12-17-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-17 09:00",
+  "epoch": 1797494400000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 93472.31,
-  "piano": "Il mercato è attualmente chiuso e la sessione di contrattazione è terminata. In osservanza delle regole, non è possibile inserire ordini a mercato chiuso. Attualmente detengo una sola posizione aperta in GLD, che mostra una leggera flessione ma nessun segnale tecnico critico. La liquidità residua è ampia e permette di pianificare con calma le mosse per la prossima seduta.",
-  "perLaProssima": "Verificare l'apertura dei mercati nella prossima sessione, controllando in particolare il comportamento di GLD e l'andamento generale degli indici principali per valutare eventuali nuove opportunità di ingresso.",
+  "conto": 93503.2,
+  "piano": "Il mercato è attualmente chiuso per il briefing mattutito e non è possibile inserire ordini. Osservo la posizione aperta su GLD che registra una leggera flessione ma resta sotto controllo. La liquidità è elevata e permette di valutare nuovi ingressi dopo l'apertura ufficiale. Mantengo la disciplina evitando qualsiasi operazione prematura prima del suono della campana.",
+  "perLaProssima": "Controllare l'apertura dei mercati, verificare la reazione del prezzo di GLD e monitorare gli indici SPY e QQQ per individuare eventuali occasioni di acquisto.",
   "note": "",
-  "equityGiorno": 93489.54,
+  "equityGiorno": 93503.2,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 334.9714,
-      "pnlPerc": -0.00956239750775148
+      "prezzo": 335.54,
+      "pnlPerc": -0.007881170929073134
     }
   ],
   "quotazioni": {
     "SPY": 696.18,
-    "QQQ": 640,
-    "IWM": 258.72,
-    "AAPL": 326.52,
-    "MSFT": 421.64,
-    "NVDA": 123.27,
+    "QQQ": 648.9,
+    "IWM": 260.22,
+    "AAPL": 327.84,
+    "MSFT": 428.39,
+    "NVDA": 129.6,
     "GLD": 335.1,
-    "TLT": 81.58
+    "TLT": 81.11
   },
   "ordini48h": [
     {

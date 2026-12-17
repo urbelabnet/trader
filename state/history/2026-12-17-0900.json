@@ -1,0 +1,58 @@
+{
+  "runId": "2026-12-17-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-17 09:00",
+  "epoch": 1797494400000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93503.2,
+  "piano": "Il mercato è attualmente chiuso per il briefing mattutito e non è possibile inserire ordini. Osservo la posizione aperta su GLD che registra una leggera flessione ma resta sotto controllo. La liquidità è elevata e permette di valutare nuovi ingressi dopo l'apertura ufficiale. Mantengo la disciplina evitando qualsiasi operazione prematura prima del suono della campana.",
+  "perLaProssima": "Controllare l'apertura dei mercati, verificare la reazione del prezzo di GLD e monitorare gli indici SPY e QQQ per individuare eventuali occasioni di acquisto.",
+  "note": "",
+  "equityGiorno": 93503.2,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 335.54,
+      "pnlPerc": -0.007881170929073134
+    }
+  ],
+  "quotazioni": {
+    "SPY": 696.18,
+    "QQQ": 648.9,
+    "IWM": 260.22,
+    "AAPL": 327.84,
+    "MSFT": 428.39,
+    "NVDA": 129.6,
+    "GLD": 335.1,
+    "TLT": 81.11
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    }
+  ]
+}
