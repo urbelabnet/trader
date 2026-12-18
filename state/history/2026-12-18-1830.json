@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-18-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-18 18:30",
+  "epoch": 1797615000000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93772.32,
+  "piano": "Osservo che il mercato è aperto e il conto dispone di buona liquidità con due posizioni attive in portafoglio, GLD e QQQ. QQQ mostra un modesto guadagno attorno all'1.5 percento mentre GLD è in lieve calo inferiore all'uno percento. Non emergono segnali urgenti di chiusura o di acquisto aggressivo in questo momento, quindi preferisco mantenere l'assetto attuale. Valuto prudente non forzare nuovi ingressi oggi.",
+  "perLaProssima": "Monitorare la tenuta dei prezzi di QQQ e GLD alla prossima sveglia per valutare eventuali prese di profitto o stop loss.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-18 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93345.08,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 335.07,
+      "pnlPerc": -0.009270858744723616
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 675.465,
+      "pnlPerc": 0.01584377302873999
+    }
+  ],
+  "quotazioni": {
+    "SPY": 725.99,
+    "QQQ": 675.51,
+    "IWM": 266.77,
+    "AAPL": 337.61,
+    "MSFT": 448.245,
+    "NVDA": 139.165,
+    "GLD": 335,
+    "TLT": 80.365
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-17T18:39:13.390609Z",
+      "prezzoMed": 664.93
+    }
+  ]
+}
