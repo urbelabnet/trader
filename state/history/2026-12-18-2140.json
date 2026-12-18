@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-18-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-18 21:40",
+  "epoch": 1797626400000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93755.03,
+  "piano": "Osservo la chiusura della seduta odierna con il portafoglio composto da GLD e QQQ che mantengono performance stabili. GLD segna una leggera flessione mentre QQQ consolida il buon guadagno accumulato nei giorni scorsi. Essendo in fase di chiusura di mercato non posso e non devo inviare ordini operativi. Scelgo quindi di mantenere l'attuale esposizione per preservare il capitale e rispettare le regole del sistema.",
+  "perLaProssima": "Verificare l'apertura dei mercati alla prossima sveglia e controllare l'andamento di QQQ e GLD per eventuali variazioni di tendenza.",
+  "note": "",
+  "equityGiorno": 93345.08,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 334.4477,
+      "pnlPerc": -0.011110864548296464
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 676.07,
+      "pnlPerc": 0.016753643240642022
+    }
+  ],
+  "quotazioni": {
+    "SPY": 726.51,
+    "QQQ": 676.035,
+    "IWM": 266.715,
+    "AAPL": 336.87,
+    "MSFT": 451.17,
+    "NVDA": 140.02,
+    "GLD": 334.44,
+    "TLT": 80.325
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-17T18:39:13.390609Z",
+      "prezzoMed": 664.93
+    }
+  ]
+}
