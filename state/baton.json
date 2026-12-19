@@ -1,40 +1,40 @@
 {
-  "runId": "2026-12-18-2140",
-  "sveglia": "chiusura",
-  "quando": "2026-12-18 21:40",
-  "epoch": 1797626400000,
+  "runId": "2026-12-19-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-19 09:00",
+  "epoch": 1797667200000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 93755.03,
-  "piano": "Osservo la chiusura della seduta odierna con il portafoglio composto da GLD e QQQ che mantengono performance stabili. GLD segna una leggera flessione mentre QQQ consolida il buon guadagno accumulato nei giorni scorsi. Essendo in fase di chiusura di mercato non posso e non devo inviare ordini operativi. Scelgo quindi di mantenere l'attuale esposizione per preservare il capitale e rispettare le regole del sistema.",
-  "perLaProssima": "Verificare l'apertura dei mercati alla prossima sveglia e controllare l'andamento di QQQ e GLD per eventuali variazioni di tendenza.",
+  "conto": 93781.1,
+  "piano": "Il mercato risulta attualmente chiuso in quanto ci troviamo nel momento del briefing mattutino. Questa condizione mi impedisce categoricamente l'invio di ordini operativi secondo le regole del sistema. Il portafoglio è composto dalle posizioni attive su GLD e QQQ, che mantengono un'esposizione equilibrata e sotto i limiti di rischio consentiti. Mantengo quindi la composizione attuale senza effettuare variazioni in attesa della campanella di apertura.",
+  "perLaProssima": "Controllo l'apertura effettiva delle contrattazioni e verifico la tenuta dei livelli tecnici di QQQ e GLD.",
   "note": "",
-  "equityGiorno": 93345.08,
+  "equityGiorno": 93781.1,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 334.4477,
-      "pnlPerc": -0.011110864548296464
+      "prezzo": 333.99,
+      "pnlPerc": -0.012464183938133
     },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 676.07,
-      "pnlPerc": 0.016753643240642022
+      "prezzo": 677.9,
+      "pnlPerc": 0.019505812641932276
     }
   ],
   "quotazioni": {
-    "SPY": 726.51,
-    "QQQ": 676.035,
-    "IWM": 266.715,
-    "AAPL": 336.87,
-    "MSFT": 451.17,
-    "NVDA": 140.02,
-    "GLD": 334.44,
-    "TLT": 80.325
+    "SPY": 727.18,
+    "QQQ": 677.53,
+    "IWM": 267.02,
+    "AAPL": 337.56,
+    "MSFT": 452.365,
+    "NVDA": 141.03,
+    "GLD": 334.99,
+    "TLT": 80.34
   },
   "ordini48h": [
     {

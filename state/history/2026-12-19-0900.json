@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-19-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-19 09:00",
+  "epoch": 1797667200000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93781.1,
+  "piano": "Il mercato risulta attualmente chiuso in quanto ci troviamo nel momento del briefing mattutino. Questa condizione mi impedisce categoricamente l'invio di ordini operativi secondo le regole del sistema. Il portafoglio è composto dalle posizioni attive su GLD e QQQ, che mantengono un'esposizione equilibrata e sotto i limiti di rischio consentiti. Mantengo quindi la composizione attuale senza effettuare variazioni in attesa della campanella di apertura.",
+  "perLaProssima": "Controllo l'apertura effettiva delle contrattazioni e verifico la tenuta dei livelli tecnici di QQQ e GLD.",
+  "note": "",
+  "equityGiorno": 93781.1,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 333.99,
+      "pnlPerc": -0.012464183938133
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 677.9,
+      "pnlPerc": 0.019505812641932276
+    }
+  ],
+  "quotazioni": {
+    "SPY": 727.18,
+    "QQQ": 677.53,
+    "IWM": 267.02,
+    "AAPL": 337.56,
+    "MSFT": 452.365,
+    "NVDA": 141.03,
+    "GLD": 334.99,
+    "TLT": 80.34
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-17T18:39:13.390609Z",
+      "prezzoMed": 664.93
+    }
+  ]
+}
