@@ -1,13 +1,13 @@
 {
-  "runId": "2026-12-19-0900",
+  "runId": "2026-12-20-0900",
   "sveglia": "briefing",
-  "quando": "2026-12-19 09:00",
-  "epoch": 1797667200000,
+  "quando": "2026-12-20 09:00",
+  "epoch": 1797753600000,
   "ordini": [],
   "rifiutati": [],
   "conto": 93781.1,
-  "piano": "Il mercato risulta attualmente chiuso in quanto ci troviamo nel momento del briefing mattutino. Questa condizione mi impedisce categoricamente l'invio di ordini operativi secondo le regole del sistema. Il portafoglio è composto dalle posizioni attive su GLD e QQQ, che mantengono un'esposizione equilibrata e sotto i limiti di rischio consentiti. Mantengo quindi la composizione attuale senza effettuare variazioni in attesa della campanella di apertura.",
-  "perLaProssima": "Controllo l'apertura effettiva delle contrattazioni e verifico la tenuta dei livelli tecnici di QQQ e GLD.",
+  "piano": "Il mercato è attualmente chiuso per il briefing mattutino, quindi non posso inserire alcun ordine operativo. Osservo il portafoglio composto da GLD e QQQ, dove QQQ mostra una buona performance positiva mentre GLD è leggermente in flessione ma comunque stabile. Le esposizioni rientrano perfettamente nei limiti consentiti dal risk management. Rimango in attesa della riapertura delle borse per valutare la direzione dei prezzi.",
+  "perLaProssima": "Verificherò l'andamento all'apertura dei mercati per controllare la tenuta delle posizioni attive su QQQ e GLD e valutare eventuali nuove opportunità.",
   "note": "",
   "equityGiorno": 93781.1,
   "posizioni": [
@@ -44,6 +44,78 @@
       "stato": "filled",
       "creatoIl": "2026-12-17T18:39:13.390609Z",
       "prezzoMed": 664.93
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-04T15:49:43.309761Z",
+      "prezzoMed": 655.22
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-25T17:55:10.395932Z",
+      "prezzoMed": 624.876897
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.707236Z",
+      "prezzoMed": 650.681724
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.549456Z",
+      "prezzoMed": 722.78
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-20T16:02:15.172261Z",
+      "prezzoMed": 705.348462
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-11-16T16:00:10.743393Z",
+      "prezzoMed": 667.6975
     }
   ]
 }
