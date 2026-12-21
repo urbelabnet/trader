@@ -1,40 +1,40 @@
 {
-  "runId": "2026-12-20-0900",
-  "sveglia": "briefing",
-  "quando": "2026-12-20 09:00",
-  "epoch": 1797753600000,
+  "runId": "2026-12-21-1540",
+  "sveglia": "apertura",
+  "quando": "2026-12-21 15:40",
+  "epoch": 1797864000000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 93781.1,
-  "piano": "Il mercato è attualmente chiuso per il briefing mattutino, quindi non posso inserire alcun ordine operativo. Osservo il portafoglio composto da GLD e QQQ, dove QQQ mostra una buona performance positiva mentre GLD è leggermente in flessione ma comunque stabile. Le esposizioni rientrano perfettamente nei limiti consentiti dal risk management. Rimango in attesa della riapertura delle borse per valutare la direzione dei prezzi.",
-  "perLaProssima": "Verificherò l'andamento all'apertura dei mercati per controllare la tenuta delle posizioni attive su QQQ e GLD e valutare eventuali nuove opportunità.",
-  "note": "",
-  "equityGiorno": 93781.1,
+  "conto": 93579.87,
+  "piano": "Osservo il portafoglio e noto che QQQ prosegue il suo trend positivo con una performance del +1.39%, mentre GLD accusa una lieve flessione negativa ma senza segnali di allarme critici. La liquidità disponibile è ampia e le posizioni attive sono solo due, rispettando ampiamente i limiti di diversificazione e concentrazione del capitale. Al momento non vi sono urgenze di bilanciamento o chiusura forzata, quindi preferisco mantenere lo status quo. Decido di non inserire nuovi ordini operativi per lasciare che le posizioni attuali evolvano.",
+  "perLaProssima": "Controllare la tenuta dei prezzi di QQQ e GLD alla prossima sveglia e verificare se emergono segnali di inversione o opportunità per un nuovo titolo.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-21 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93579.87,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 333.99,
-      "pnlPerc": -0.012464183938133
+      "prezzo": 332.24,
+      "pnlPerc": -0.017638553464490878
     },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 677.9,
-      "pnlPerc": 0.019505812641932276
+      "prezzo": 674.19,
+      "pnlPerc": 0.013926277954070511
     }
   ],
   "quotazioni": {
-    "SPY": 727.18,
-    "QQQ": 677.53,
-    "IWM": 267.02,
-    "AAPL": 337.56,
-    "MSFT": 452.365,
-    "NVDA": 141.03,
-    "GLD": 334.99,
-    "TLT": 80.34
+    "SPY": 729.615,
+    "QQQ": 674.24,
+    "IWM": 267.32,
+    "AAPL": 339.36,
+    "MSFT": 463.74,
+    "NVDA": 141.52,
+    "GLD": 332.16,
+    "TLT": 80.01
   },
   "ordini48h": [
     {
