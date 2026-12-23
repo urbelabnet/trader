@@ -1,0 +1,121 @@
+{
+  "runId": "2026-12-23-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-23 18:30",
+  "epoch": 1798047000000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 93491.76,
+  "piano": "Osservo il portafoglio che mostra QQQ in territorio positivo con un guadagno del 1.5% e GLD in flessione del 2.3%. La liquidità disponibile è ampia, circa il 60% dell'equity, e non ci sono posizioni che superano il limite del 20% del capitale. Ritengo che la situazione sia stabile e non vi siano motivi validi per aprire nuove posizioni o chiudere quelle attuali. Mantengo quindi la posizione attuale per lasciare spazio agli asset in portafoglio.",
+  "perLaProssima": "Controllare l'evoluzione della performance di GLD per verificare se la flessione si arresta e monitorare QQQ per eventuali segnali di consolidamento del guadagno.",
+  "note": "",
+  "equityGiorno": 93300.99,
+  "posizioni": [
+    {
+      "simbolo": "GLD",
+      "qty": 55,
+      "prezzoCarico": 338.205455,
+      "prezzo": 330.17,
+      "pnlPerc": -0.0237590934185256
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 675.07,
+      "pnlPerc": 0.015249725535018875
+    }
+  ],
+  "quotazioni": {
+    "SPY": 732.92,
+    "QQQ": 675.07,
+    "IWM": 266.52,
+    "AAPL": 343.055,
+    "MSFT": 458.965,
+    "NVDA": 138.935,
+    "GLD": 330.17,
+    "TLT": 79.72
+  },
+  "ordini48h": [
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-17T18:39:13.390609Z",
+      "prezzoMed": 664.93
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-16T17:53:36.771924Z",
+      "prezzoMed": 634.182143
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "buy",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.113199Z",
+      "prezzoMed": 338.205454
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-12-15T14:49:09.048172Z",
+      "prezzoMed": 698.926923
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-12-04T15:49:43.309761Z",
+      "prezzoMed": 655.22
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-25T17:55:10.395932Z",
+      "prezzoMed": 624.876897
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "buy",
+      "qty": 29,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.707236Z",
+      "prezzoMed": 650.681724
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-23T19:10:31.549456Z",
+      "prezzoMed": 722.78
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "sell",
+      "qty": 26,
+      "stato": "filled",
+      "creatoIl": "2026-11-20T16:02:15.172261Z",
+      "prezzoMed": 705.348462
+    },
+    {
+      "simbolo": "QQQ",
+      "lato": "sell",
+      "qty": 28,
+      "stato": "filled",
+      "creatoIl": "2026-11-16T16:00:10.743393Z",
+      "prezzoMed": 667.6975
+    }
+  ]
+}
