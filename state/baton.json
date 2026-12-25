@@ -1,29 +1,29 @@
 {
-  "runId": "2026-12-24-2140",
-  "sveglia": "chiusura",
-  "quando": "2026-12-24 21:40",
-  "epoch": 1798144800000,
+  "runId": "2026-12-25-0900",
+  "sveglia": "briefing",
+  "quando": "2026-12-25 09:00",
+  "epoch": 1798185600000,
   "ordini": [],
   "rifiutati": [],
-  "conto": 93773.44,
-  "piano": "Il mercato risulta chiuso in questa fase di festività, impedendo l'invio di qualsiasi operazione di compravendita. Le posizioni aperte su GLD e QQQ mostrano rispettivamente una lieve perdita e un discreto profitto, ma non richiedono interventi urgenti. La liquidità disponibile è ampia e sicura, rispettando pienamente le regole di diversificazione e dimensionamento del portafoglio. Valuto quindi opportuno mantenere l'assetto attuale senza forzare l'operatività durante la chiusura.",
-  "perLaProssima": "Controllare la riapertura dei mercati per verificare i prezzi di apertura di GLD e QQQ, monitorando eventuali gap o variazioni improvvise.",
+  "conto": 93778.17,
+  "piano": "Oggi è il giorno di Natale e il mercato risulta giustamente chiuso, impedendo qualsiasi invio di ordini operativi. Analizzando la situazione contabile, noto che le posizioni su GLD e QQQ restano stabili all'interno dei limiti di rischio consentiti. Dispongo di un'ottima riserva di liquidità per pianificare futuri ingressi non appena le contrattazioni riprenderanno regolarmente. Pertanto, l'approccio migliore consiste nel mantenere l'assetto attuale senza compiere alcuna azione.",
+  "perLaProssima": "Verificare la regolare riapertura dei mercati finanziari alla prossima sveglia, monitorando l'andamento di GLD e QQQ rispetto ai prezzi correnti.",
   "note": "",
-  "equityGiorno": 93812.08,
+  "equityGiorno": 93778.17,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 332.9853,
-      "pnlPerc": -0.015434863402779761
+      "prezzo": 332.44,
+      "pnlPerc": -0.01704719694719287
     },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 679.6,
-      "pnlPerc": 0.022062472741491698
+      "prezzo": 680.84,
+      "pnlPerc": 0.023927330696464414
     }
   ],
   "quotazioni": {
