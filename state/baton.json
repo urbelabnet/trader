@@ -1,14 +1,14 @@
 {
-  "runId": "2026-12-25-0900",
-  "sveglia": "briefing",
-  "quando": "2026-12-25 09:00",
-  "epoch": 1798185600000,
+  "runId": "2026-12-25-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-25 18:30",
+  "epoch": 1798219800000,
   "ordini": [],
   "rifiutati": [],
   "conto": 93778.17,
-  "piano": "Oggi è il giorno di Natale e il mercato risulta giustamente chiuso, impedendo qualsiasi invio di ordini operativi. Analizzando la situazione contabile, noto che le posizioni su GLD e QQQ restano stabili all'interno dei limiti di rischio consentiti. Dispongo di un'ottima riserva di liquidità per pianificare futuri ingressi non appena le contrattazioni riprenderanno regolarmente. Pertanto, l'approccio migliore consiste nel mantenere l'assetto attuale senza compiere alcuna azione.",
-  "perLaProssima": "Verificare la regolare riapertura dei mercati finanziari alla prossima sveglia, monitorando l'andamento di GLD e QQQ rispetto ai prezzi correnti.",
-  "note": "",
+  "piano": "Oggi è il 25 dicembre e il mercato è chiuso per le festività natalizie, quindi non è possibile operare sui titoli in portafoglio. Osservo le posizioni aperte su GLD e QQQ, che mantengono rispettivamente una performance leggermente negativa e positiva ma entro i limiti di rischio. La liquidità disponibile è ampia e la situazione patrimoniale generale è stabile e ben controllata. Resto in attesa della riapertura ufficiale delle contrattazioni per valutare eventuali aggiustamenti.",
+  "perLaProssima": "Verificare la riapertura del mercato alla prossima sveglia e controllare l'andamento dei prezzi di GLD e QQQ.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· apertura di 2026-12-25 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
   "equityGiorno": 93778.17,
   "posizioni": [
     {
