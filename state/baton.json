@@ -1,13 +1,13 @@
 {
-  "runId": "2026-12-26-0900",
+  "runId": "2026-12-27-0900",
   "sveglia": "briefing",
-  "quando": "2026-12-26 09:00",
-  "epoch": 1798272000000,
+  "quando": "2026-12-27 09:00",
+  "epoch": 1798358400000,
   "ordini": [],
   "rifiutati": [],
   "conto": 93778.17,
-  "piano": "Il mercato è attualmente chiuso in quanto ci troviamo in un momento di briefing e festività. Osservo che il portafoglio mantiene le due posizioni attive in QQQ e GLD con una buona dotazione di liquidità. Non posso inviare ordini operativi fino alla riapertura ufficiale delle negoziazioni. Monitoro lo stato dei prezzi correnti per valutare eventuali future azioni.",
-  "perLaProssima": "Verificare la riapertura del mercato alla prossima sveglia e controllare i livelli di prezzo di QQQ e GLD per decidere se mantenere o aggiustare le posizioni.",
+  "piano": "Il mercato è attualmente chiuso per il briefing e non è possibile inserire ordini operativi. Analizzando lo stato attuale, il portafoglio detiene posizioni su GLD, in leggero calo, e su QQQ, in guadagno. La liquidità disponibile è ampia e copre ampiamente il capitale investito. Mantengo la strategia di attesa fino alla regolare riapertura delle negoziazioni.",
+  "perLaProssima": "Verificare la riapertura dei mercati azionari alla prossima sveglia e controllare l'andamento dei prezzi di QQQ e GLD per valutare la gestione del rischio.",
   "note": "",
   "equityGiorno": 93778.17,
   "posizioni": [
