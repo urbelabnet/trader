@@ -1,40 +1,47 @@
 {
-  "runId": "2026-12-28-1830",
-  "sveglia": "meta",
-  "quando": "2026-12-28 18:30",
-  "epoch": 1798479000000,
-  "ordini": [],
+  "runId": "2026-12-29-1540",
+  "sveglia": "apertura",
+  "quando": "2026-12-29 15:40",
+  "epoch": 1798555200000,
+  "ordini": [
+    {
+      "simbolo": "GLD",
+      "lato": "sell",
+      "qty": 55,
+      "esito": "accettato"
+    }
+  ],
   "rifiutati": [],
-  "conto": 93421.61,
-  "piano": "Osservo il portafoglio composto da GLD in leggero calo e QQQ in profitto. La liquidità è elevata e le posizioni rientrano nei limiti di rischio consentiti. Non rilevo segnali di urgenza per variare l'esposizione attuale. Decido di mantenere le posizioni esistenti senza effettuare nuove operazioni in questa sessione.",
-  "perLaProssima": "Controllare l'evoluzione dei prezzi di QQQ e GLD alla prossima sveglia e monitorare eventuali variazioni di volatilità sui mercati.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-28 09:00\n· apertura di 2026-12-28 15:40\nNon le recupero: un ordine di ore fa non ha piu senso.",
-  "equityGiorno": 93421.61,
+  "conto": 93380.79,
+  "piano": "Osservo il portafoglio che attualmente detiene posizioni su GLD, in passivo, e QQQ, in guadagno. La liquidità disponibile è ampia, pari a circa cinquantasei mila euro su una equity totale di oltre novantatré mila. Le posizioni attuali rispettano i limiti di allocazione del venti percento per titolo imposti dal sistema di rischio. Valuto che non vi siano urgenze operative tali da giustificare l'apertura di nuove posizioni o la chiusura di quelle esistenti in questa fase di apertura. Decido quindi di mantenere l'attuale assetto senza inviare nuovi ordini.",
+  "perLaProssima": "Monitorare la tenuta dei prezzi di QQQ e l'eventuale recupero di GLD, verificando inoltre se la liquidità elevata possa essere impiegata su altri strumenti dell'universo consentito alla prossima sveglia.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-29 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93380.79,
   "posizioni": [
     {
       "simbolo": "GLD",
       "qty": 55,
       "prezzoCarico": 338.205455,
-      "prezzo": 328.555,
-      "pnlPerc": -0.028534297295707327
+      "prezzo": 326.34,
+      "pnlPerc": -0.03508357072478325
     },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 675.7371,
-      "pnlPerc": 0.016252989036440086
+      "prezzo": 678.63,
+      "pnlPerc": 0.020603672567037202
     }
   ],
   "quotazioni": {
-    "SPY": 737.24,
-    "QQQ": 675.77,
-    "IWM": 267.12,
-    "AAPL": 344.48,
-    "MSFT": 465.08,
-    "NVDA": 140.1,
-    "GLD": 328.57,
-    "TLT": 79.59
+    "SPY": 737.11,
+    "QQQ": 678.64,
+    "IWM": 266.71,
+    "AAPL": 343.8,
+    "MSFT": 461.775,
+    "NVDA": 141.66,
+    "GLD": 326.28,
+    "TLT": 79.395
   },
   "ordini48h": [
     {
