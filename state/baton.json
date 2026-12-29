@@ -1,128 +1,42 @@
 {
-  "runId": "2026-12-29-1540",
-  "sveglia": "apertura",
-  "quando": "2026-12-29 15:40",
-  "epoch": 1798555200000,
-  "ordini": [
-    {
-      "simbolo": "GLD",
-      "lato": "sell",
-      "qty": 55,
-      "esito": "accettato"
-    }
-  ],
+  "runId": "2026-12-29-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-29 21:40",
+  "epoch": 1798576800000,
+  "ordini": [],
   "rifiutati": [],
-  "conto": 93380.79,
-  "piano": "Osservo il portafoglio che attualmente detiene posizioni su GLD, in passivo, e QQQ, in guadagno. La liquidità disponibile è ampia, pari a circa cinquantasei mila euro su una equity totale di oltre novantatré mila. Le posizioni attuali rispettano i limiti di allocazione del venti percento per titolo imposti dal sistema di rischio. Valuto che non vi siano urgenze operative tali da giustificare l'apertura di nuove posizioni o la chiusura di quelle esistenti in questa fase di apertura. Decido quindi di mantenere l'attuale assetto senza inviare nuovi ordini.",
-  "perLaProssima": "Monitorare la tenuta dei prezzi di QQQ e l'eventuale recupero di GLD, verificando inoltre se la liquidità elevata possa essere impiegata su altri strumenti dell'universo consentito alla prossima sveglia.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-29 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "conto": 93263.66,
+  "piano": "Osservo la chiusura del mercato con una posizione aperta su QQQ in buon guadagno e GLD recentemente chiuso in pari o in leggero profitto. La liquidità è elevata e copre oltre il settanta percento del capitale totale disponibile. A mercato chiuso non è possibile inviare ordini operativi secondo le regole del sistema di paper trading. Decido quindi di non effettuare alcuna transazione in questa sessione serale.",
+  "perLaProssima": "Verificare l'apertura della prossima sessione e valutare eventuali opportunità di ingresso su nuovi titoli rispettando il limite massimo del venti percento per posizione.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2026-12-29 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
   "equityGiorno": 93380.79,
   "posizioni": [
-    {
-      "simbolo": "GLD",
-      "qty": 55,
-      "prezzoCarico": 338.205455,
-      "prezzo": 326.34,
-      "pnlPerc": -0.03508357072478325
-    },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 678.63,
-      "pnlPerc": 0.020603672567037202
+      "prezzo": 674.545,
+      "pnlPerc": 0.014460168739566586
     }
   ],
   "quotazioni": {
-    "SPY": 737.11,
-    "QQQ": 678.64,
-    "IWM": 266.71,
-    "AAPL": 343.8,
-    "MSFT": 461.775,
-    "NVDA": 141.66,
-    "GLD": 326.28,
-    "TLT": 79.395
+    "SPY": 736.24,
+    "QQQ": 674.53,
+    "IWM": 266.69,
+    "AAPL": 343.36,
+    "MSFT": 461.64,
+    "NVDA": 139.965,
+    "GLD": 324.355,
+    "TLT": 79.405
   },
   "ordini48h": [
     {
-      "simbolo": "QQQ",
-      "lato": "buy",
-      "qty": 28,
-      "stato": "filled",
-      "creatoIl": "2026-12-17T18:39:13.390609Z",
-      "prezzoMed": 664.93
-    },
-    {
-      "simbolo": "QQQ",
-      "lato": "sell",
-      "qty": 28,
-      "stato": "filled",
-      "creatoIl": "2026-12-16T17:53:36.771924Z",
-      "prezzoMed": 634.182143
-    },
-    {
       "simbolo": "GLD",
-      "lato": "buy",
+      "lato": "sell",
       "qty": 55,
       "stato": "filled",
-      "creatoIl": "2026-12-15T14:49:09.113199Z",
-      "prezzoMed": 338.205454
-    },
-    {
-      "simbolo": "SPY",
-      "lato": "sell",
-      "qty": 26,
-      "stato": "filled",
-      "creatoIl": "2026-12-15T14:49:09.048172Z",
-      "prezzoMed": 698.926923
-    },
-    {
-      "simbolo": "QQQ",
-      "lato": "buy",
-      "qty": 28,
-      "stato": "filled",
-      "creatoIl": "2026-12-04T15:49:43.309761Z",
-      "prezzoMed": 655.22
-    },
-    {
-      "simbolo": "QQQ",
-      "lato": "sell",
-      "qty": 29,
-      "stato": "filled",
-      "creatoIl": "2026-11-25T17:55:10.395932Z",
-      "prezzoMed": 624.876897
-    },
-    {
-      "simbolo": "QQQ",
-      "lato": "buy",
-      "qty": 29,
-      "stato": "filled",
-      "creatoIl": "2026-11-23T19:10:31.707236Z",
-      "prezzoMed": 650.681724
-    },
-    {
-      "simbolo": "SPY",
-      "lato": "buy",
-      "qty": 26,
-      "stato": "filled",
-      "creatoIl": "2026-11-23T19:10:31.549456Z",
-      "prezzoMed": 722.78
-    },
-    {
-      "simbolo": "SPY",
-      "lato": "sell",
-      "qty": 26,
-      "stato": "filled",
-      "creatoIl": "2026-11-20T16:02:15.172261Z",
-      "prezzoMed": 705.348462
-    },
-    {
-      "simbolo": "QQQ",
-      "lato": "sell",
-      "qty": 28,
-      "stato": "filled",
-      "creatoIl": "2026-11-16T16:00:10.743393Z",
-      "prezzoMed": 667.6975
+      "creatoIl": "2026-12-29T15:42:56.240696Z",
+      "prezzoMed": 326.29
     }
   ]
 }
