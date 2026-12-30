@@ -1,0 +1,55 @@
+{
+  "runId": "2026-12-30-1540",
+  "sveglia": "apertura",
+  "quando": "2026-12-30 15:40",
+  "epoch": 1798641600000,
+  "ordini": [
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 25,
+      "esito": "accettato"
+    },
+    {
+      "simbolo": "MSFT",
+      "lato": "buy",
+      "qty": 40,
+      "esito": "accettato"
+    }
+  ],
+  "rifiutati": [],
+  "conto": 93332.58,
+  "piano": "Osservo il mercato in apertura con una situazione patrimoniale solida e una posizione positiva già aperta su QQQ. Dispongo di abbondante liquidità e decido di impiegarne una parte per entrare su SPY e MSFT. Questa mossa distribuisce il rischio su più simboli senza violare i tetti massimi percentuali per singola posizione. Monitoro l'andamento generale per confermare la bontà degli ingressi scelti.",
+  "perLaProssima": "Controllare l'esecuzione degli ordini inseriti e verificare la tenuta dei supporti per tutte le posizioni attive in portafoglio.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-30 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 93332.58,
+  "posizioni": [
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 677.02,
+      "pnlPerc": 0.01818236506098391
+    }
+  ],
+  "quotazioni": {
+    "SPY": 736.09,
+    "QQQ": 677.02,
+    "IWM": 265.41,
+    "AAPL": 342.38,
+    "MSFT": 465.11,
+    "NVDA": 138.72,
+    "GLD": 325.295,
+    "TLT": 79.38
+  },
+  "ordini48h": [
+    {
+      "simbolo": "GLD",
+      "lato": "sell",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-29T15:42:56.240696Z",
+      "prezzoMed": 326.29
+    }
+  ]
+}
