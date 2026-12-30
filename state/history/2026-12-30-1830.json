@@ -1,0 +1,72 @@
+{
+  "runId": "2026-12-30-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-30 18:30",
+  "epoch": 1798651800000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 92725.1,
+  "piano": "Osservo che gli ordini recenti su SPY e MSFT sono stati regolarmente eseguiti e si trovano attualmente in leggero territorio negativo, mentre QQQ mostra una performance positiva. Il portafoglio detiene tre posizioni ben bilanciate e non supera il limite del venti percento per singolo titolo rispetto all'equity totale. Dispongo ancora di liquidità sufficiente ma ritengo prudente non aggiungere nuove posizioni in questa fase per consolidare quelle esistenti. Gestisco il rischio monitorando la tenuta dei prezzi attuali senza compiere ulteriori azioni operative oggi.",
+  "perLaProssima": "Verificare la chiusura della sessione odierna, monitorare il comportamento dei tre titoli in portafoglio rispetto ai prezzi di carico e pianificare eventuali aggiustamenti in base ai movimenti di mercato di domani.",
+  "note": "",
+  "equityGiorno": 93332.58,
+  "posizioni": [
+    {
+      "simbolo": "MSFT",
+      "qty": 40,
+      "prezzoCarico": 465.19,
+      "prezzo": 460.29,
+      "pnlPerc": -0.010533330467120912
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 668.66,
+      "pnlPerc": 0.005609613041974371
+    },
+    {
+      "simbolo": "SPY",
+      "qty": 25,
+      "prezzoCarico": 736.206,
+      "prezzo": 729.11,
+      "pnlPerc": -0.009638606585656736
+    }
+  ],
+  "quotazioni": {
+    "SPY": 729.12,
+    "QQQ": 668.6,
+    "IWM": 262.03,
+    "AAPL": 339.31,
+    "MSFT": 460.325,
+    "NVDA": 136.255,
+    "GLD": 322.69,
+    "TLT": 79.23
+  },
+  "ordini48h": [
+    {
+      "simbolo": "MSFT",
+      "lato": "buy",
+      "qty": 40,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.441292Z",
+      "prezzoMed": 465.19
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 25,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.414548Z",
+      "prezzoMed": 736.206
+    },
+    {
+      "simbolo": "GLD",
+      "lato": "sell",
+      "qty": 55,
+      "stato": "filled",
+      "creatoIl": "2026-12-29T15:42:56.240696Z",
+      "prezzoMed": 326.29
+    }
+  ]
+}

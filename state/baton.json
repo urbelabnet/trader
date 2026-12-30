@@ -1,48 +1,65 @@
 {
-  "runId": "2026-12-30-1540",
-  "sveglia": "apertura",
-  "quando": "2026-12-30 15:40",
-  "epoch": 1798641600000,
-  "ordini": [
-    {
-      "simbolo": "SPY",
-      "lato": "buy",
-      "qty": 25,
-      "esito": "accettato"
-    },
-    {
-      "simbolo": "MSFT",
-      "lato": "buy",
-      "qty": 40,
-      "esito": "accettato"
-    }
-  ],
+  "runId": "2026-12-30-1830",
+  "sveglia": "meta",
+  "quando": "2026-12-30 18:30",
+  "epoch": 1798651800000,
+  "ordini": [],
   "rifiutati": [],
-  "conto": 93332.58,
-  "piano": "Osservo il mercato in apertura con una situazione patrimoniale solida e una posizione positiva già aperta su QQQ. Dispongo di abbondante liquidità e decido di impiegarne una parte per entrare su SPY e MSFT. Questa mossa distribuisce il rischio su più simboli senza violare i tetti massimi percentuali per singola posizione. Monitoro l'andamento generale per confermare la bontà degli ingressi scelti.",
-  "perLaProssima": "Controllare l'esecuzione degli ordini inseriti e verificare la tenuta dei supporti per tutte le posizioni attive in portafoglio.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2026-12-30 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "conto": 92725.1,
+  "piano": "Osservo che gli ordini recenti su SPY e MSFT sono stati regolarmente eseguiti e si trovano attualmente in leggero territorio negativo, mentre QQQ mostra una performance positiva. Il portafoglio detiene tre posizioni ben bilanciate e non supera il limite del venti percento per singolo titolo rispetto all'equity totale. Dispongo ancora di liquidità sufficiente ma ritengo prudente non aggiungere nuove posizioni in questa fase per consolidare quelle esistenti. Gestisco il rischio monitorando la tenuta dei prezzi attuali senza compiere ulteriori azioni operative oggi.",
+  "perLaProssima": "Verificare la chiusura della sessione odierna, monitorare il comportamento dei tre titoli in portafoglio rispetto ai prezzi di carico e pianificare eventuali aggiustamenti in base ai movimenti di mercato di domani.",
+  "note": "",
   "equityGiorno": 93332.58,
   "posizioni": [
+    {
+      "simbolo": "MSFT",
+      "qty": 40,
+      "prezzoCarico": 465.19,
+      "prezzo": 460.29,
+      "pnlPerc": -0.010533330467120912
+    },
     {
       "simbolo": "QQQ",
       "qty": 28,
       "prezzoCarico": 664.93,
-      "prezzo": 677.02,
-      "pnlPerc": 0.01818236506098391
+      "prezzo": 668.66,
+      "pnlPerc": 0.005609613041974371
+    },
+    {
+      "simbolo": "SPY",
+      "qty": 25,
+      "prezzoCarico": 736.206,
+      "prezzo": 729.11,
+      "pnlPerc": -0.009638606585656736
     }
   ],
   "quotazioni": {
-    "SPY": 736.09,
-    "QQQ": 677.02,
-    "IWM": 265.41,
-    "AAPL": 342.38,
-    "MSFT": 465.11,
-    "NVDA": 138.72,
-    "GLD": 325.295,
-    "TLT": 79.38
+    "SPY": 729.12,
+    "QQQ": 668.6,
+    "IWM": 262.03,
+    "AAPL": 339.31,
+    "MSFT": 460.325,
+    "NVDA": 136.255,
+    "GLD": 322.69,
+    "TLT": 79.23
   },
   "ordini48h": [
+    {
+      "simbolo": "MSFT",
+      "lato": "buy",
+      "qty": 40,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.441292Z",
+      "prezzoMed": 465.19
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 25,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.414548Z",
+      "prezzoMed": 736.206
+    },
     {
       "simbolo": "GLD",
       "lato": "sell",
