@@ -1,0 +1,64 @@
+{
+  "runId": "2026-12-31-2140",
+  "sveglia": "chiusura",
+  "quando": "2026-12-31 21:40",
+  "epoch": 1798749600000,
+  "ordini": [],
+  "rifiutati": [],
+  "conto": 92282.19,
+  "piano": "Osservo che la sessione odierna si sta chiudendo con il portafoglio che mantiene le posizioni aperte su MSFT, QQQ e SPY. I prezzi registrano lievi flessioni negative ma le posizioni rientrano ampiamente nei limiti percentuali consentiti. La liquidità residua è buona e non vi è alcuna necessità di intervenire operativamente in chiusura d'anno. Decido quindi di non inviare ordini per evitare esposizioni non necessarie durante il passaggio all'anno nuovo.",
+  "perLaProssima": "Verificare l'apertura della prima seduta del nuovo anno e controllare l'andamento dei mercati per eventuali segnali di inversione o consolidamento.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2026-12-31 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "equityGiorno": 92564.61,
+  "posizioni": [
+    {
+      "simbolo": "MSFT",
+      "qty": 40,
+      "prezzoCarico": 465.19,
+      "prezzo": 457.375,
+      "pnlPerc": -0.016799587265418428
+    },
+    {
+      "simbolo": "QQQ",
+      "qty": 28,
+      "prezzoCarico": 664.93,
+      "prezzo": 662.35,
+      "pnlPerc": -0.0038801076805076136
+    },
+    {
+      "simbolo": "SPY",
+      "qty": 25,
+      "prezzoCarico": 736.206,
+      "prezzo": 723.125,
+      "pnlPerc": -0.01776812468249378
+    }
+  ],
+  "quotazioni": {
+    "SPY": 723.15,
+    "QQQ": 662.36,
+    "IWM": 260.185,
+    "AAPL": 337.385,
+    "MSFT": 457.42,
+    "NVDA": 134.645,
+    "GLD": 327.21,
+    "TLT": 77.92
+  },
+  "ordini48h": [
+    {
+      "simbolo": "MSFT",
+      "lato": "buy",
+      "qty": 40,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.441292Z",
+      "prezzoMed": 465.19
+    },
+    {
+      "simbolo": "SPY",
+      "lato": "buy",
+      "qty": 25,
+      "stato": "filled",
+      "creatoIl": "2026-12-30T14:59:13.414548Z",
+      "prezzoMed": 736.206
+    }
+  ]
+}
