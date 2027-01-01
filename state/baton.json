@@ -1,14 +1,14 @@
 {
-  "runId": "2027-01-01-1540",
-  "sveglia": "apertura",
-  "quando": "2027-01-01 15:40",
-  "epoch": 1798814400000,
+  "runId": "2027-01-01-2140",
+  "sveglia": "chiusura",
+  "quando": "2027-01-01 21:40",
+  "epoch": 1798836000000,
   "ordini": [],
   "rifiutati": [],
   "conto": 92291.47,
-  "piano": "Osservo che il mercato è attualmente chiuso in quanto oggi è il primo gennaio e la sessione non è ancora operativa. Le posizioni aperte su MSFT, QQQ e SPY mostrano lievi perdite non reali ma la situazione del portafoglio è stabile e ben diversificata. Le regole impongono di non inserire alcun ordine quando il mercato è chiuso e di limitarsi alla pianificazione. Attendo quindi l'effettiva apertura delle contrattazioni per valutare eventuali movimenti di prezzo.",
-  "perLaProssima": "Controllo la riapertura dei mercati nella prossima sveglia per verificare la tenuta dei supporti sulle posizioni attuali e valutare eventuali ingressi o gestioni del rischio.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· briefing di 2027-01-01 09:00\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "piano": "Il mercato è attualmente chiuso per festività, quindi non posso inserire alcun ordine secondo le regole operative stabilite. Osservo che le posizioni aperte in MSFT, QQQ e SPY registrano lievi flessioni negative ma restano ben al di sotto dei limiti di rischio del portafoglio. La liquidità disponibile è adeguata e la gestione del rischio non richiede interventi immediati al momento. Attendo la riapertura della sessione di contrattazione per valutare la direzione dei prezzi.",
+  "perLaProssima": "Controllo l'apertura della prossima sessione di mercato per monitorare la tenuta dei prezzi su MSFT, SPY e QQQ e decidere se mantenere le posizioni o applicare correzioni.",
+  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2027-01-01 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
   "equityGiorno": 92291.47,
   "posizioni": [
     {
