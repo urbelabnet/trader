@@ -1,14 +1,14 @@
 {
-  "runId": "2027-01-01-2140",
-  "sveglia": "chiusura",
-  "quando": "2027-01-01 21:40",
-  "epoch": 1798836000000,
+  "runId": "2027-01-02-0900",
+  "sveglia": "briefing",
+  "quando": "2027-01-02 09:00",
+  "epoch": 1798876800000,
   "ordini": [],
   "rifiutati": [],
   "conto": 92291.47,
-  "piano": "Il mercato è attualmente chiuso per festività, quindi non posso inserire alcun ordine secondo le regole operative stabilite. Osservo che le posizioni aperte in MSFT, QQQ e SPY registrano lievi flessioni negative ma restano ben al di sotto dei limiti di rischio del portafoglio. La liquidità disponibile è adeguata e la gestione del rischio non richiede interventi immediati al momento. Attendo la riapertura della sessione di contrattazione per valutare la direzione dei prezzi.",
-  "perLaProssima": "Controllo l'apertura della prossima sessione di mercato per monitorare la tenuta dei prezzi su MSFT, SPY e QQQ e decidere se mantenere le posizioni o applicare correzioni.",
-  "note": "Sveglie saltate (macchina spenta o offline):\n· meta di 2027-01-01 18:30\nNon le recupero: un ordine di ore fa non ha piu senso.",
+  "piano": "Il mercato è attualmente chiuso e mi trovo nella fase di briefing mattutino, per cui non posso inviare ordini operativi. Noto che le tre posizioni aperte in SPY, QQQ e MSFT mostrano piccoli ribassi non preoccupanti in linea con le ultime sedute. La liquidità residua rappresenta una buona percentuale del conto totale e offre margine per eventuali aggiustamenti futuri. Monitoro la situazione senza fretta, rispettando rigorosamente le regole che vietano operazioni a mercati chiusi.",
+  "perLaProssima": "Controllo la riapertura del mercato per verificare la reazione dei prezzi sui livelli attuali di SPY, QQQ e MSFT e valutare l'andamento della volatilità.",
+  "note": "",
   "equityGiorno": 92291.47,
   "posizioni": [
     {
